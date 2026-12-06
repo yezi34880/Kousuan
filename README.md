@@ -24,4 +24,10 @@
 
 ## 🛠 技术实现
 
-纯原生 **HTML + CSS + JavaScript** 单文件实现，零依赖、零构建。克隆或下载后，直接用浏览器打开 `index.html` 即可游玩。
+网页版为纯原生 **HTML + CSS + JavaScript** 单文件实现，零依赖、零构建。克隆或下载后，直接用浏览器打开 `index.html` 即可游玩。
+
+## 📁 项目结构
+
+- `index.html` —— **网页版**游戏（GitHub Pages 在线试玩的就是它）
+- `Kousuan-Wechat/` —— **微信小游戏版**，独立源码目录，用微信开发者工具导入该目录即可运行
+- `screenshots/` —— README 展示用的游戏截图
