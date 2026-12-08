@@ -1,0 +1,3 @@
+# WeChat DevTools project configs (contain appid; keep out of the repo)
+project.config.json
+project.private.config.json
